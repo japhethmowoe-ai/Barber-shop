@@ -1,0 +1,179 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BASE */
+body {
+    font-family: Georgia, serif;
+    background-color: #0e0e0e;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #000;
+    border-bottom: 1px solid #c9a24d;
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: #c9a24d;
+}
+
+.navbar nav a {
+    color: #ffffff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar nav a:hover {
+    color: #c9a24d;
+}
+
+.hero {
+    position: relative;
+    height: 90vh;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    padding: 12px 30px;
+    background: #c9a24d;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 2px;
+}
+
+.btn:hover {
+    background: #e0b85c;
+}
+
+
+section {
+    padding: 80px 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #c9a24d;
+}
+
+
+.about p {
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+
+.service-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.service {
+    border: 1px solid #c9a24d;
+    padding: 20px;
+    text-align: center;
+}
+
+.service h3 {
+    margin-bottom: 10px;
+}
+
+.service span {
+    font-size: 1.2rem;
+    color: #c9a24d;
+}
+
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.photo {
+    height: 200px;
+    border: 1px solid #c9a24d;
+    overflow: hidden;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+}
+
+.contact p {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    border-top: 1px solid #c9a24d;
+    font-size: 0.9rem;
+}
+
+.contact-socials {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.contact-socials .social img {
+    width: 30px;
+    height: 40px;
+    transition: transform 0.2s;
+}
+
+.contact-socials .social:hover img {
+    transform: scale(1.2);
+}
